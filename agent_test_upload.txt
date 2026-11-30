@@ -1,1 +1,0 @@
-github_put_file 连通性测试
